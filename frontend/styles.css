@@ -1,0 +1,147 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: #0b1220;
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND MODERNO */
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, #2563eb33, transparent 40%),
+    radial-gradient(circle at 80% 30%, #7c3aed33, transparent 40%),
+    radial-gradient(circle at 50% 80%, #06b6d433, transparent 40%);
+  filter: blur(40px);
+  z-index: -1;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+}
+
+.topbar p {
+  opacity: 0.6;
+  font-size: 13px;
+}
+
+/* GRID PRINCIPAL (BENTO STYLE) */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 20px;
+}
+
+/* CARDS */
+.card {
+  border-radius: 18px;
+  padding: 20px;
+}
+
+/* GLASSMORPHISM MODERNO */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+/* FORM */
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(0,0,0,0.2);
+  color: white;
+  outline: none;
+}
+
+input:focus {
+  border-color: #60a5fa;
+}
+
+/* BOTONES */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  transition: 0.2s;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.full {
+  grid-column: span 2;
+}
+
+/* LISTA GRID */
+.grid-cards {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+/* CARD AUTO */
+.auto {
+  padding: 15px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.2s;
+}
+
+.auto:hover {
+  transform: scale(1.03);
+  background: rgba(255,255,255,0.06);
+}
+
+.auto h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.auto p {
+  font-size: 12px;
+  opacity: 0.7;
+}

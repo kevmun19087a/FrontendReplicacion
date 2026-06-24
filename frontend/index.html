@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Autos Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="topbar">
+    <div>
+      <h1>Autos Dashboard</h1>
+      <p>Gestión de inventario en tiempo real</p>
+    </div>
+
+    <button onclick="cargar()" class="primary">
+      ↻ Refrescar
+    </button>
+  </div>
+
+  <!-- FORM -->
+  <div class="grid">
+
+    <div class="card glass form-card">
+      <h2>Agregar vehículo</h2>
+
+      <div class="form">
+        <input id="marca" placeholder="Marca">
+        <input id="modelo" placeholder="Modelo">
+        <input id="anio" placeholder="Año">
+        <input id="color" placeholder="Color">
+        <input id="precio" placeholder="Precio">
+
+        <button onclick="agregar()" class="primary full">
+          + Crear auto
+        </button>
+      </div>
+    </div>
+
+    <!-- LISTADO -->
+    <div class="card glass list-card">
+      <h2>Inventario</h2>
+      <div id="lista" class="grid-cards"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
